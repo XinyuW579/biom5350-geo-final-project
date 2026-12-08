@@ -53,3 +53,18 @@ Can you help make my description of the project more concise and clear?
 Provided wording suggestions while preserving the student's scientific content and conclusions.
 ## Summary
 AI was used for:
+brainstorming project framing
+
+organizing the final report
+
+selecting how to present results
+
+Partial debugging
+
+structuring the GitHub repository
+
+formatting the README
+
+improving clarity and wording
+
+The student independently completed the data processing, statistical analysis, coding, major debugging, validation, and scientific interpretation.
